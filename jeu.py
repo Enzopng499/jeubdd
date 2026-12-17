@@ -167,25 +167,3 @@ def main():
             print("Quitter le jeu")
             break
 main()
-
-
-
-    
-
-
-
-    
-
-
-
-
-
-    
-
-
-
-
-
-
-
-
