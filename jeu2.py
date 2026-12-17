@@ -464,18 +464,34 @@ def afficher_leaderboard_joueur(db, player):
 #       2 Ne pas prendre le drop, continuer la partie
 #   verifier le choix avec get_valid_choice (message, option, erreur)
 #   si choix == 1 
-#       donner l'arme au héro
+#       donner l'arme a un membre de l'equipe en vie
 #   sinon   
 #       partie continue
 #   ecrire (la partie continue bonne chance pour la vague suivante)
 
-#evenement special()
-#     recuêrer le nombre de round actuel
-#     tant que round actuel <= 30
-#       ecrire le round actuel
 
-#       si le round actuel divisible par 3 et le reste = 0
-#          on appel la fonction drop_arme
+#drop_hp
+#   recuperer la liste des potions dans la bdd
+#   une potion au hasard choisie dans la liste potions
+#   afficher le nom de la potion et le nombre de hp rendus
+#   si le joueur veut prendre la potion 
+#       options 1 Prendre la potion, continuer la partie
+#   sinon
+#       2 Ne pas prendre la potion, continuer la partie
+#   verifier le choix avec get_valid_choice (message, option, erreur)
+#   si choix == 1
+#       choisir un perso en vie dans l'equipe
+#       ajouter les hp de la potion aux pv du perso
+#       sans depasser ses pv max (si deja full pv rien ne change)
+#   ecrire (la partie continue bonne chance pour la vague suivante)
+
+
+#evenement special()
+#   si le round actuel est divisible par 3 et le reste = 0
+#       on appel la fonction drop arme 
+#   si le round actuel divisible par 2 et reste = 0
+#       appeler la fonction, hp
+#   ecrire le round actuel
 
 
 
