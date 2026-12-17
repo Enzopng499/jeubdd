@@ -493,6 +493,7 @@ def afficher_leaderboard_joueur(db, player):
 #       appeler la fonction, hp
 #   ecrire le round actuel
 
-
+#choix cible 
+#
 
 main()
