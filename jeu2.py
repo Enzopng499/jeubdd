@@ -493,7 +493,14 @@ def afficher_leaderboard_joueur(db, player):
 #       appeler la fonction, hp
 #   ecrire le round actuel
 
-#choix cible 
-#
+#transferer arme
+#	si perso_mort n'a pas d'arme
+#		arreter la fonction
+#	recuperer les membres en vie 
+#	si personne n'est en vie
+#		arreter la fonction
+#	afficher que perso_mort laisse tomber son arme (nom + bonus)
+#	creer la liste des textes des persos en vie 
+
 
 main()
